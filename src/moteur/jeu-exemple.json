@@ -1,0 +1,1968 @@
+{
+ "_lisez_moi": "Données réelles produites par le vrai moteur d'aides de Legit (paquet de règles I), le 17/12/2026, pour un profil d'exemple : Inès, 21 ans, étudiante à l'ULB, habite Ixelles en colocation mais domiciliée chez ses parents, job étudiant de 600 € brut / 550 € net par mois, pas de personne à charge. 'parcours' = les questions servies par le moteur, dans l'ordre, avec la réponse donnée. 'resultat' = ce que le moteur rend ensuite (aides qui ne concernent pas ce profil déjà retirées). Ne modifie aucun texte, montant ni condition : ils viennent de sources officielles.",
+ "date_d_evaluation": "2026-12-17",
+ "parcours": [
+  {
+   "question": {
+    "n": 1,
+    "code": "date_naissance",
+    "libelle": "Ta date de naissance",
+    "aide": null,
+    "format": "date",
+    "k": 1,
+    "saisie": "date",
+    "choix": []
+   },
+   "reponse_donnee": "2005-05-10"
+  },
+  {
+   "question": {
+    "n": 2,
+    "code": "commune",
+    "libelle": "Ta commune",
+    "aide": null,
+    "format": "autocompletion_commune",
+    "k": 2,
+    "saisie": "commune",
+    "choix": []
+   },
+   "reponse_donnee": "21009"
+  },
+  {
+   "question": {
+    "n": 28,
+    "code": "nationalite",
+    "libelle": "Tu es belge ?",
+    "aide": null,
+    "format": "choix_unique",
+    "k": 3,
+    "saisie": null,
+    "choix": [
+     {
+      "libelle": "Oui",
+      "valeur": "belge"
+     },
+     {
+      "libelle": "Non, d’un pays de l’UE",
+      "valeur": "ue"
+     },
+     {
+      "libelle": "Non, d’un autre pays",
+      "valeur": "hors_ue"
+     },
+     {
+      "libelle": "Je préfère ne pas répondre",
+      "valeur": null
+     }
+    ]
+   },
+   "reponse_donnee": "belge"
+  },
+  {
+   "question": {
+    "n": 3,
+    "code": "situation",
+    "libelle": "Ta situation aujourd'hui",
+    "aide": null,
+    "format": "choix_unique",
+    "k": 4,
+    "saisie": null,
+    "choix": [
+     {
+      "libelle": "Étudiant·e (y compris en alternance)",
+      "valeur": "etudiant"
+     },
+     {
+      "libelle": "Diplômé·e sans emploi",
+      "valeur": "diplome_sans_emploi"
+     },
+     {
+      "libelle": "Salarié·e",
+      "valeur": "salarie"
+     },
+     {
+      "libelle": "Indépendant·e",
+      "valeur": "independant"
+     },
+     {
+      "libelle": "Autre",
+      "valeur": "autre"
+     },
+     {
+      "libelle": "Je préfère ne pas répondre",
+      "valeur": null
+     }
+    ]
+   },
+   "reponse_donnee": "etudiant"
+  },
+  {
+   "question": {
+    "n": 17,
+    "code": "type_etablissement",
+    "libelle": "Tu étudies dans quel type d’établissement ?",
+    "aide": null,
+    "format": "choix_unique",
+    "k": 5,
+    "saisie": null,
+    "choix": [
+     {
+      "libelle": "Université",
+      "valeur": "universite"
+     },
+     {
+      "libelle": "Haute école",
+      "valeur": "haute_ecole"
+     },
+     {
+      "libelle": "École supérieure des arts",
+      "valeur": "esa"
+     },
+     {
+      "libelle": "Promotion sociale",
+      "valeur": "promotion_sociale"
+     },
+     {
+      "libelle": "Alternance (IFAPME, EFP, CEFA)",
+      "valeur": "alternance"
+     },
+     {
+      "libelle": "Formation Bruxelles Formation ou Forem",
+      "valeur": "formation"
+     },
+     {
+      "libelle": "Secondaire",
+      "valeur": "secondaire"
+     },
+     {
+      "libelle": "Études en Flandre",
+      "valeur": "flandre"
+     },
+     {
+      "libelle": "Étranger",
+      "valeur": "etranger"
+     },
+     {
+      "libelle": "Autre",
+      "valeur": "autre"
+     },
+     {
+      "libelle": "Je préfère ne pas répondre",
+      "valeur": null
+     }
+    ]
+   },
+   "reponse_donnee": "universite"
+  },
+  {
+   "question": {
+    "n": 14,
+    "code": "etablissement",
+    "libelle": "Tu étudies où ?",
+    "aide": null,
+    "format": "choix_unique",
+    "k": 6,
+    "saisie": null,
+    "choix": [
+     {
+      "libelle": "ULB",
+      "valeur": "ulb"
+     },
+     {
+      "libelle": "UCLouvain",
+      "valeur": "uclouvain"
+     },
+     {
+      "libelle": "ULiège",
+      "valeur": "uliege"
+     },
+     {
+      "libelle": "UMons",
+      "valeur": "umons"
+     },
+     {
+      "libelle": "UNamur",
+      "valeur": "unamur"
+     },
+     {
+      "libelle": "UCLouvain Saint-Louis Bruxelles",
+      "valeur": "usaint_louis"
+     },
+     {
+      "libelle": "Autre établissement",
+      "valeur": "autre"
+     },
+     {
+      "libelle": "Je préfère ne pas répondre",
+      "valeur": null
+     }
+    ]
+   },
+   "reponse_donnee": "ulb"
+  },
+  {
+   "question": {
+    "n": 5,
+    "code": "fin_etudes",
+    "libelle": "Tu as fini tes études quand ?",
+    "aide": null,
+    "format": "mois_annee",
+    "k": 7,
+    "saisie": "mois",
+    "choix": [
+     {
+      "libelle": "Je n'ai pas encore fini",
+      "valeur": "PAS_ENCORE_FINI"
+     },
+     {
+      "libelle": "Je préfère ne pas répondre",
+      "valeur": null
+     }
+    ]
+   },
+   "reponse_donnee": "PAS_ENCORE_FINI"
+  },
+  {
+   "question": {
+    "n": 10,
+    "code": "inscription_service_emploi",
+    "libelle": "Aujourd’hui, tu es inscrit·e comme chercheur·se d’emploi chez Actiris ?",
+    "aide": null,
+    "format": "oui_avec_date_ou_non",
+    "k": 8,
+    "saisie": null,
+    "choix": [
+     {
+      "libelle": "Oui, à cette date",
+      "valeur": {
+       "inscrit": true,
+       "date": null
+      },
+      "avecDate": true
+     },
+     {
+      "libelle": "Oui, je ne sais plus quand",
+      "valeur": {
+       "inscrit": true,
+       "date": null
+      }
+     },
+     {
+      "libelle": "Non, plus maintenant",
+      "valeur": {
+       "inscrit": false
+      }
+     },
+     {
+      "libelle": "Non, jamais",
+      "valeur": {
+       "inscrit": false,
+       "jamais": true
+      }
+     },
+     {
+      "libelle": "Je préfère ne pas répondre",
+      "valeur": null
+     }
+    ]
+   },
+   "reponse_donnee": {
+    "inscrit": false,
+    "jamais": true
+   }
+  },
+  {
+   "question": {
+    "n": 4,
+    "code": "logement",
+    "libelle": "Tu vis où, et où es-tu domicilié·e ?",
+    "aide": null,
+    "format": "choix_unique",
+    "k": 9,
+    "saisie": null,
+    "choix": [
+     {
+      "libelle": "Chez mes parents, et j’y suis domicilié·e",
+      "valeur": "chez_parents|parents"
+     },
+     {
+      "libelle": "En colocation ou en kot, domicilié·e chez mes parents",
+      "valeur": "colocation|parents"
+     },
+     {
+      "libelle": "En colocation ou en kot, domicilié·e là",
+      "valeur": "colocation|ici"
+     },
+     {
+      "libelle": "Seul·e, à mon adresse",
+      "valeur": "isole|ici"
+     },
+     {
+      "libelle": "En couple, à notre adresse",
+      "valeur": "en_couple|ici"
+     },
+     {
+      "libelle": "Autre ou je ne sais pas",
+      "valeur": "|"
+     }
+    ]
+   },
+   "reponse_donnee": "colocation|parents"
+  },
+  {
+   "question": {
+    "n": 7,
+    "code": "revenu_brut_mensuel",
+    "libelle": "Ton revenu brut, par mois",
+    "aide": "Le brut, c’est ton salaire avant les cotisations et l’impôt : le montant en haut de ta fiche de paie. Ce qui arrive sur ton compte, c’est le net, plus bas.",
+    "format": "numerique",
+    "k": 10,
+    "saisie": "nombre",
+    "choix": [
+     {
+      "libelle": "Je préfère ne pas répondre",
+      "valeur": null
+     }
+    ]
+   },
+   "reponse_donnee": 600
+  },
+  {
+   "question": {
+    "n": 16,
+    "code": "revenu_net_mensuel",
+    "libelle": "Ton revenu net dans ta poche, par mois",
+    "aide": null,
+    "format": "numerique",
+    "k": 11,
+    "saisie": "nombre",
+    "choix": [
+     {
+      "libelle": "Je ne sais pas",
+      "valeur": "JE_NE_SAIS_PAS"
+     },
+     {
+      "libelle": "Je préfère ne pas répondre",
+      "valeur": null
+     }
+    ]
+   },
+   "reponse_donnee": 550
+  },
+  {
+   "question": {
+    "n": 15,
+    "code": "beneficiaire_ris",
+    "libelle": "Tu reçois un revenu d’intégration sociale de ton CPAS ?",
+    "aide": null,
+    "format": "choix_unique",
+    "k": 12,
+    "saisie": null,
+    "choix": [
+     {
+      "libelle": "Oui",
+      "valeur": "oui"
+     },
+     {
+      "libelle": "Non",
+      "valeur": "non"
+     },
+     {
+      "libelle": "Je ne sais pas",
+      "valeur": "JE_NE_SAIS_PAS"
+     },
+     {
+      "libelle": "Je préfère ne pas répondre",
+      "valeur": null
+     }
+    ]
+   },
+   "reponse_donnee": "non"
+  },
+  {
+   "question": {
+    "n": 12,
+    "code": "personnes_a_charge",
+    "libelle": "Combien de personnes sont à ta charge ?",
+    "aide": null,
+    "format": "numerique",
+    "k": 13,
+    "saisie": "nombre",
+    "choix": [
+     {
+      "libelle": "Je préfère ne pas répondre",
+      "valeur": null
+     }
+    ]
+   },
+   "reponse_donnee": 0
+  }
+ ],
+ "reponses_finales": {
+  "date_naissance": "2005-05-10",
+  "commune": "21009",
+  "nationalite": "belge",
+  "situation": "etudiant",
+  "type_etablissement": "universite",
+  "etablissement": "ulb",
+  "fin_etudes": "PAS_ENCORE_FINI",
+  "inscription_service_emploi": {
+   "inscrit": false,
+   "jamais": true
+  },
+  "logement": "colocation",
+  "domicile": "parents",
+  "adresse_officielle": "oui",
+  "revenu_brut_mensuel": 600,
+  "revenu_net_mensuel": 550,
+  "beneficiaire_ris": "non",
+  "personnes_a_charge": 0
+ },
+ "resultat": [
+  {
+   "code": "ALLOC_INSERTION",
+   "label": "Allocations d'insertion",
+   "organisme": "Un syndicat ou la CAPAC : CAPAC, CSC, FGTB ou SYNOVA",
+   "description": "Les allocations d'insertion, c'est un revenu versé chaque mois pendant 12 mois, si tu es sans emploi une fois tes études et ton stage d'insertion terminés.",
+   "state": "non_eligible",
+   "concerns_profile": true,
+   "reason": "Ton stage d'insertion n'est pas terminé. Il commence à ton inscription comme chercheur·se d'emploi, jamais avant la fin de tes études, et le droit s'ouvre à sa fin.",
+   "refusal_kind": "temporaire",
+   "conditions": [
+    {
+     "libelle": "Tu as droit aux allocations d'insertion",
+     "etat": "non_remplie",
+     "questions": [
+      18,
+      11,
+      39,
+      6
+     ]
+    }
+   ],
+   "amount": {
+    "value": 659.88,
+    "unit": "EUR",
+    "period": "mois",
+    "source": {
+     "url": "https://www.onem.be/citoyens/chomage-complet/a-combien-seleve-votre-allocation-/a-combien-seleve-votre-allocation-apres-des-etudes-",
+     "verified_at": "2026-10-13"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.onem.be/citoyens/chomage-complet/comment-devez-vous-demander-les-allocations-/a-quels-organismes-devez-vous-vous-adresser-",
+   "source": {
+    "url": "https://www.onem.be/citoyens/chomage-complet/reforme-de-la-reglementation-du-chomage/avez-vous-droit-aux-allocations-apres-des-etudes-allocations-dinsertion-et-pendant-combien-de-temps",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Ce calcul n'est pas une décision d'octroi.",
+    "Le montant affiché est un plancher : il est plus élevé si tu es cohabitant avec charge de famille, ou si tu cohabites avec un conjoint qui ne dispose que de revenus de remplacement.",
+    "Si tu as assez travaillé comme salarié·e pour avoir droit aux allocations de chômage, tu y es admis·e d'office, à la place des allocations d'insertion.",
+    "Tu ne dois plus être soumis·e à l'obligation scolaire : elle dure jusqu'à tes 18 ans, ou jusqu'au 30 juin de l'année de tes 18 ans si ton anniversaire tombe après le 30 juin."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "CHOMAGE_APRES_EMPLOI",
+   "label": "Allocations de chômage",
+   "organisme": "Un syndicat ou la CAPAC : CAPAC, CSC, FGTB ou SYNOVA",
+   "description": "Un revenu de remplacement de l'ONEM quand tu perds ton emploi sans l'avoir voulu, si tu as assez travaillé comme salarié·e.",
+   "state": "non_eligible",
+   "concerns_profile": true,
+   "reason": "Tu es encore aux études : ton chemin, à la fin de tes études, est le stage d'insertion, puis les allocations d'insertion. Le chômage après un emploi suit un emploi perdu.",
+   "refusal_kind": "definitif",
+   "conditions": [
+    {
+     "libelle": "Tu es inscrit·e comme chercheur·se d'emploi",
+     "etat": "a_faire",
+     "questions": [],
+     "demarche": "Inscris-toi comme chercheur·se d'emploi, chez Actiris à Bruxelles ou au Forem en Wallonie."
+    },
+    {
+     "libelle": "Tu n'as pas d'emploi en ce moment",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu as assez de jours de travail sous contrat sur la période de référence",
+     "etat": "inconnue",
+     "questions": [
+      24,
+      43
+     ]
+    },
+    {
+     "libelle": "Tu n'es plus aux études",
+     "etat": "non_remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu es privé·e de travail et de rémunération",
+     "etat": "inconnue",
+     "questions": [
+      25
+     ]
+    },
+    {
+     "libelle": "Ton dernier emploi s'est arrêté sans que tu le veuilles",
+     "etat": "inconnue",
+     "questions": [
+      26
+     ]
+    },
+    {
+     "libelle": "Tu es apte au travail",
+     "etat": "inconnue",
+     "questions": [
+      27
+     ]
+    }
+   ],
+   "amount": {
+    "value": 2812.94,
+    "unit": "EUR",
+    "period": "mois",
+    "source": {
+     "url": "https://www.onem.be/documentation/montants/chomage-complet-nouvelle-reglementation",
+     "verified_at": "2026-11-27"
+    }
+   },
+   "amount_is_maximum": true,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.onem.be/citoyens/chomage-complet/comment-devez-vous-demander-les-allocations-/a-quels-organismes-devez-vous-vous-adresser-",
+   "source": {
+    "url": "https://www.onem.be/page/avez-vous-droit-aux-allocations-de-chomage-apres-une-occupation---situation-a-partir-du-01.03.2026-",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Ce calcul n'est pas une décision d'octroi.",
+    "Depuis le 1er mars 2026, les allocations de chômage sont limitées dans le temps."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "AIDES_FORMATION",
+   "label": "Formations gratuites",
+   "organisme": "Bruxelles Formation",
+   "description": "Une fois inscrit·e comme chercheur·se d'emploi, tu peux suivre gratuitement les formations de Bruxelles Formation et de ses partenaires.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es inscrit·e comme chercheur·se d'emploi",
+     "etat": "a_faire",
+     "questions": [],
+     "demarche": "Inscris-toi comme chercheur·se d'emploi, chez Actiris à Bruxelles ou au Forem en Wallonie."
+    },
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.bruxellesformation.brussels/trouver-une-formation/",
+   "source": {
+    "url": "https://www.bruxellesformation.brussels/trouver-une-formation/en-pratique/conditions/",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "INTERVENTION_MAJOREE",
+   "label": "Intervention majorée (BIM)",
+   "organisme": "Ta mutuelle",
+   "description": "Tes consultations, tes médicaments et tes frais d'hospitalisation te coûtent moins cher si les revenus de ton ménage sont sous un plafond.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu as demandé des allocations, les revenus de ton ménage restent sous le plafond, ou tu reçois le revenu d'intégration depuis au moins 3 mois",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend de la date de ta demande d'allocations : un syndicat ou la CAPAC peut te la donner. Dépend des revenus de ton ménage : ta mutuelle peut te le dire. Ta mutuelle regarde les revenus de ton ménage de l'an dernier, ou ceux d'aujourd'hui si tu es au chômage ou en incapacité depuis 3 mois : elle te dit si tu y as droit."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "sante",
+   "demarche_url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/facilites-financieres/intervention-majoree",
+   "source": {
+    "url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/facilites-financieres/intervention-majoree",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Cette estimation part de ton revenu d'aujourd'hui, alors que ta mutuelle regarde tes revenus de l'année passée : le résultat peut différer. Si tu es isolé·e, avec ou sans enfant à charge, et au chômage depuis au moins trois mois, ta mutuelle vérifie d'elle-même tes revenus, sans démarche de ta part.",
+    "Après trois mois complets et ininterrompus de revenu d'intégration, ta mutuelle t'accorde d'elle-même l'intervention majorée : tes soins de santé te coûtent moins cher, sans demande de ta part."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "TICKET_MODERATEUR",
+   "label": "Ticket modérateur réduit chez le généraliste",
+   "organisme": "Ta mutuelle",
+   "description": "Chez ton médecin généraliste, tu paies une part réduite de la consultation au lieu du tarif plein.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu as demandé des allocations, les revenus de ton ménage restent sous le plafond, ou tu reçois le revenu d'intégration depuis au moins 3 mois",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend de la date de ta demande d'allocations : un syndicat ou la CAPAC peut te la donner. Dépend des revenus de ton ménage : ta mutuelle peut te le dire. Ta mutuelle regarde les revenus de ton ménage de l'an dernier, ou ceux d'aujourd'hui si tu es au chômage ou en incapacité depuis 3 mois : elle te dit si tu y as droit."
+    }
+   ],
+   "amount": {
+    "value": 1.5,
+    "unit": "EUR",
+    "period": "consultation",
+    "source": {
+     "url": "https://www.inami.fgov.be/SiteCollectionDocuments/tarif_medecins_partie01_20260901.pdf",
+     "verified_at": "2026-08-27"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "sante",
+   "demarche_url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/les-prestations-de-sante-que-vous-rembourse-votre-mutualite",
+   "source": {
+    "url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/les-prestations-de-sante-que-vous-rembourse-votre-mutualite",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Le montant affiché est un maximum : avec un dossier médical global chez ton généraliste, tu paies encore moins."
+   ],
+   "acquisition": "automatique"
+  },
+  {
+   "code": "STIB_BIM",
+   "label": "Abonnement STIB tarif BIM",
+   "organisme": "STIB",
+   "description": "Un abonnement annuel à tarif réduit sur le réseau STIB, à Bruxelles, si tu as le statut BIM.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu as demandé des allocations, les revenus de ton ménage restent sous le plafond, ou tu reçois le revenu d'intégration depuis au moins 3 mois",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend de la date de ta demande d'allocations : un syndicat ou la CAPAC peut te la donner. Dépend des revenus de ton ménage : ta mutuelle peut te le dire. Ta mutuelle regarde les revenus de ton ménage de l'an dernier, ou ceux d'aujourd'hui si tu es au chômage ou en incapacité depuis 3 mois : elle te dit si tu y as droit."
+    }
+   ],
+   "amount": {
+    "value": 96,
+    "unit": "EUR",
+    "period": "an",
+    "source": {
+     "url": "https://www.stib-mivb.be/accueil/support-client/tarifs-et-titres-de-transport",
+     "verified_at": "2026-11-12"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "mobilite",
+   "demarche_url": "https://www.stib-mivb.be/accueil/support-client/tarifs-et-titres-de-transport",
+   "source": {
+    "url": "https://www.stib-mivb.be/files/live/sites/STIBMIVB/files/Legal/3_Annexe%20aux%20RT_Titres%20de%20transport%20STIB_FR.pdf",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "STIB_TARIF_SOCIAL",
+   "label": "Abonnement STIB tarif social",
+   "organisme": "STIB",
+   "description": "Un abonnement STIB gratuit pour un an, quand tu habites Bruxelles et reçois le revenu d'intégration (ou une aide équivalente) d'un CPAS bruxellois.",
+   "state": "non_eligible",
+   "concerns_profile": true,
+   "reason": "Le tarif social va à qui reçoit le revenu d'intégration, ou son équivalent, d'un CPAS bruxellois.",
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu reçois le revenu d'intégration",
+     "etat": "non_remplie",
+     "questions": []
+    }
+   ],
+   "amount": {
+    "value": 0,
+    "unit": "EUR",
+    "period": "an",
+    "source": {
+     "url": "https://www.stib-mivb.be/accueil/acheter/notre-catalogue-d-abonnements",
+     "verified_at": "2026-11-13"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "mobilite",
+   "demarche_url": "https://www.stib-mivb.be/accueil/acheter/notre-catalogue-d-abonnements",
+   "source": {
+    "url": "https://www.stib-mivb.be/accueil/support-client/tarifs-et-titres-de-transport",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Sur une carte MOBIB personnelle (6 € de plus si tu n'en as pas), sur tout le réseau STIB sauf la ligne 12 depuis l'aéroport.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "STIB_JEUNE",
+   "label": "Abonnement STIB 18-24 ans",
+   "organisme": "STIB",
+   "description": "Un abonnement annuel STIB à tarif jeune, de 18 à 24 ans : sans condition d'études si tu habites Bruxelles ; sinon, avec une attestation scolaire.",
+   "state": "eligible",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu as 18 ans ou plus",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu as moins de 25 ans",
+     "etat": "remplie",
+     "questions": []
+    }
+   ],
+   "amount": {
+    "value": 12,
+    "unit": "EUR",
+    "period": "an",
+    "source": {
+     "url": "https://www.stib-mivb.be/accueil/support-client/tarifs-et-titres-de-transport",
+     "verified_at": "2026-11-12"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "mobilite",
+   "demarche_url": "https://www.stib-mivb.be/acheter/abonnements-scolaires-pour-eleves-et-etudiants",
+   "source": {
+    "url": "https://www.stib-mivb.be/acheter/abonnements-scolaires-pour-eleves-et-etudiants",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Hors de Bruxelles, avec la même attestation, tu peux choisir le Brupass scolaire à 57 € par an : la STIB, et aussi le train, De Lijn et le TEC dans la zone Brupass."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "CONTRACEPTION_INAMI",
+   "label": "Remboursement de la contraception",
+   "organisme": "Ta mutuelle",
+   "description": "Ta contraception te coûte moins cher : un remboursement supplémentaire s'ajoute au remboursement classique, appliqué directement par ta pharmacie.",
+   "state": "eligible",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu as moins de 25 ans ou l'intervention majorée",
+     "etat": "remplie",
+     "questions": []
+    }
+   ],
+   "amount": {
+    "value": 3,
+    "unit": "EUR",
+    "period": "mois",
+    "source": {
+     "url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/les-prestations-de-sante-que-vous-rembourse-votre-mutualite/medicaments/remboursement-d-un-medicament/contraceptifs",
+     "verified_at": "2026-11-12"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "sante",
+   "demarche_url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/les-prestations-de-sante-que-vous-rembourse-votre-mutualite/medicaments/remboursement-d-un-medicament/contraceptifs",
+   "source": {
+    "url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/les-prestations-de-sante-que-vous-rembourse-votre-mutualite/medicaments/remboursement-d-un-medicament/contraceptifs",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [],
+   "acquisition": "automatique"
+  },
+  {
+   "code": "PILULE_LENDEMAIN",
+   "label": "Remboursement de la pilule du lendemain",
+   "organisme": "Ta mutuelle",
+   "description": "La pilule du lendemain te coûte moins cher, sans prescription et quel que soit ton âge.",
+   "state": "eligible",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [],
+   "amount": {
+    "value": 9,
+    "unit": "EUR",
+    "period": "boite",
+    "source": {
+     "url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/les-prestations-de-sante-que-vous-rembourse-votre-mutualite/medicaments/remboursement-d-un-medicament/contraceptifs",
+     "verified_at": "2026-11-12"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "sante",
+   "demarche_url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/les-prestations-de-sante-que-vous-rembourse-votre-mutualite/medicaments/remboursement-d-un-medicament/contraceptifs",
+   "source": {
+    "url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/les-prestations-de-sante-que-vous-rembourse-votre-mutualite/medicaments/remboursement-d-un-medicament/contraceptifs",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [],
+   "acquisition": "automatique"
+  },
+  {
+   "code": "SOINS_PSY_PREMIERE_LIGNE",
+   "label": "Soins psychologiques de première ligne",
+   "organisme": "Le réseau de santé mentale de ta région",
+   "description": "Des séances chez un·e psychologue conventionné·e, via les réseaux de santé mentale, sans prescription : gratuites jusqu'à 23 ans ; ensuite, la première est gratuite, puis 11 € la séance (4 € avec l'intervention majorée).",
+   "state": "eligible",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "sante",
+   "demarche_url": null,
+   "source": {
+    "url": "https://www.inami.fgov.be/fr/themes/soins-de-sante-cout-et-remboursement/les-prestations-de-sante-que-vous-rembourse-votre-mutualite/soins-de-sante-mentale/vos-soins-psychologiques-de-1re-ligne-rembourses-via-les-reseaux-de-sante-mentale",
+    "verified_at": "2026-11-24"
+   },
+   "mentions": [],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "REVENU_INTEGRATION",
+   "label": "Revenu d'intégration",
+   "organisme": "CPAS d'Ixelles",
+   "description": "Un revenu minimum que le CPAS de ta commune verse quand tes ressources sont insuffisantes, après une enquête sociale.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tes revenus semblent sous le seuil du CPAS",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Le CPAS estime tes ressources insuffisantes",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend de tes ressources et de celles des personnes avec qui tu vis : le CPAS de ta commune les calcule."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "argent",
+   "demarche_url": "https://www.socialsecurity.be/citizen/fr/static/applics/ocmw-cpas-online/index.htm",
+   "source": {
+    "url": "https://primabook.mi-is.be/fr/droit-lintegration-sociale/les-conditions-doctroi-du-droit-lintegration-sociale",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Ce calcul n'est pas une décision d'octroi.",
+    "Le revenu d'intégration complète tes ressources jusqu'à un montant par mois : 911,56 € si tu cohabites, 1 367,34 € si tu vis seul·e, 1 847,89 € si tu as une famille à ta charge (montants au 1er septembre 2026). C'est le CPAS qui décide de ta catégorie.",
+    "Le CPAS te remet un accusé de réception le jour de ta demande, et il doit décider dans les 30 jours.",
+    "Après trois mois complets et ininterrompus de revenu d'intégration, ta mutuelle t'accorde d'elle-même l'intervention majorée : tes soins de santé te coûtent moins cher, sans demande de ta part.",
+    "Le CPAS te demande d'abord de faire valoir tes autres droits, comme les allocations de chômage ou d'invalidité."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "ALLOC_FAMILIALES_BXL",
+   "label": "Allocations familiales bruxelloises",
+   "organisme": "Ta caisse d'allocations familiales : Brussels Family, Famiris, Kidslife Bruxelles ou Parentia Bruxelles",
+   "description": "Tes allocations familiales continuent après 18 ans, jusqu'à 25 ans, si tu étudies, ou pendant 360 jours au plus si tu es inscrit·e comme chercheur·se d'emploi chez Actiris après tes études. Tu les perçois toi-même si tu vis seul·e, hors de chez tes parents, si tu es marié·e, ou si tu reçois des allocations pour ton propre enfant.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es aux études ou en stage d'insertion",
+     "etat": "inconnue",
+     "questions": [
+      23
+     ]
+    },
+    {
+     "libelle": "Tu reçois toi-même tes allocations familiales bruxelloises",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Si tu vis ailleurs mais que ton adresse officielle est restée chez tes parents, fais inscrire ta nouvelle adresse à ta commune, ou montre à ta caisse d'allocations familiales un document officiel qui prouve où tu vis : tu pourras alors les percevoir toi-même."
+    },
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu as moins de 25 ans",
+     "etat": "remplie",
+     "questions": []
+    }
+   ],
+   "amount": {
+    "value": 206.97,
+    "unit": "EUR",
+    "period": "mois",
+    "source": {
+     "url": "https://famiris.brussels/fr/faq/paiements-allocations-familiales/montants-allocations-familiales/",
+     "verified_at": "2026-11-10"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "argent",
+   "demarche_url": "https://www.iriscare.brussels/fr/citoyens/familles-avec-enfants/informations-generales-pour-vos-allocations-familiales/",
+   "source": {
+    "url": "https://www.iriscare.brussels/fr/professionnels/familles-avec-enfants/caisses-dallocations-familiales/historique-des-montants/",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Le montant affiché dépend de l'établissement que tu as indiqué : il est plus élevé dans les études supérieures. Ta caisse te confirmera le tien.",
+    "Un job étudiant reste possible, mais au-delà de 240 heures par trimestre tu ne reçois pas d'allocations pour ce trimestre entier, sauf de juillet à septembre si tu continues tes études après l'été.",
+    "Tant que tu ne remplis pas les conditions pour les percevoir toi-même, ces allocations sont versées à la personne qui les reçoit pour toi, en général ton parent."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "PRET_GARANTIE_LOCATIVE",
+   "label": "Aide à la garantie locative",
+   "organisme": "Fonds du Logement de la Région de Bruxelles-Capitale",
+   "description": "Le Fonds du Logement t'aide à constituer la garantie de ton logement bruxellois.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu as 18 ans ou plus",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Le logement que tu loues est à Bruxelles",
+     "etat": "inconnue",
+     "questions": [
+      40
+     ]
+    },
+    {
+     "libelle": "Les revenus de ton ménage restent sous le plafond du Fonds du Logement",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu loues ou vas louer ton logement",
+     "etat": "inconnue",
+     "questions": [
+      22
+     ]
+    },
+    {
+     "libelle": "Tu n’es pas propriétaire d’un logement",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Le prêt ne va pas à qui est propriétaire d'un logement : le Fonds du Logement le vérifie avec toi."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": true,
+   "theme": "logement",
+   "demarche_url": "https://fonds.brussels/fr/garantie-locative",
+   "source": {
+    "url": "https://fonds.brussels/fr/garantie-locative",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Le Fonds vérifie deux conditions que ce calcul ne connaît pas : tu ne peux pas être propriétaire d'un logement, et le logement ne peut pas être un logement social.",
+    "Le bail doit durer au moins 12 mois, sauf pour un logement de transit ou un logement pour étudiant·es, où il peut être plus court. Vérifie la durée sur ton bail avant de compter dessus.",
+    "Domicilie-toi dans le logement dans les trois mois qui suivent la signature du bail.",
+    "C'est le Fonds qui décide de la forme, selon ta situation financière : soit un crédit à 0 % remboursable en 24 mois au plus, soit une aide via BRU-GAL, avec une contribution mensuelle de 13 à 39 € selon tes revenus. Avec BRU-GAL, tu restitues l'aide quand tu quittes le logement, et tu récupères alors toutes tes contributions. Tu ne choisis pas.",
+    "Le plafond porte sur le revenu imposable annuel de ton ménage, celui de ton avertissement-extrait de rôle. Ce calcul l'estime depuis ton revenu actuel : le chiffre exact est sur ce document."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "PRIME_FORMATION_BXL",
+   "label": "Prime de formation à Bruxelles",
+   "organisme": "Bruxelles Formation",
+   "description": "Pendant une formation de Bruxelles Formation, tu touches 2 € par heure suivie, et une partie de tes frais de déplacement est remboursée.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu es aux études",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu es inscrit·e comme chercheur·se d'emploi chez Actiris",
+     "etat": "a_faire",
+     "questions": [],
+     "demarche": "Inscris-toi comme chercheur·se d'emploi chez Actiris."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.bruxellesformation.brussels/trouver-une-formation/en-pratique/conditions/",
+   "source": {
+    "url": "https://www.bruxellesformation.brussels/trouver-une-formation/en-pratique/conditions/",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "La prime est de 2 € par heure de formation suivie, avec une intervention dans tes frais de déplacement entre ton domicile et le centre. Elle vaut si tu es chercheur·se d'emploi bruxellois·e inscrit·e chez Actiris, sans emploi ou à temps partiel, une fois inscrit·e à une formation de Bruxelles Formation."
+   ],
+   "acquisition": null
+  },
+  {
+   "code": "ALLOC_FAMILIALES_SUPPL_AGE",
+   "label": "Supplément d'âge annuel",
+   "organisme": "Ta caisse d'allocations familiales : Brussels Family, Famiris, Kidslife Bruxelles ou Parentia Bruxelles",
+   "description": "En plus de tes allocations familiales mensuelles, tu reçois chaque année un supplément d'âge.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es aux études ou en stage d'insertion",
+     "etat": "inconnue",
+     "questions": [
+      23
+     ]
+    },
+    {
+     "libelle": "Tu reçois toi-même tes allocations familiales bruxelloises",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Si tu vis ailleurs mais que ton adresse officielle est restée chez tes parents, fais inscrire ta nouvelle adresse à ta commune, ou montre à ta caisse d'allocations familiales un document officiel qui prouve où tu vis : tu pourras alors les percevoir toi-même."
+    },
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu as moins de 25 ans",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu auras moins de 25 ans au 1er juillet, le mois du supplément",
+     "etat": "remplie",
+     "questions": []
+    }
+   ],
+   "amount": {
+    "value": 103.49,
+    "unit": "EUR",
+    "period": "an",
+    "source": {
+     "url": "https://famiris.brussels/fr/faq/paiements-allocations-familiales/montants-allocations-familiales/",
+     "verified_at": "2026-11-10"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "argent",
+   "demarche_url": null,
+   "source": {
+    "url": "https://www.iriscare.brussels/fr/professionnels/familles-avec-enfants/caisses-dallocations-familiales/historique-des-montants/",
+    "verified_at": "2026-11-30"
+   },
+   "mentions": [
+    "Le montant affiché dépend de l'établissement que tu as indiqué : il est plus élevé dans les études supérieures. Ta caisse te confirmera le tien.",
+    "Un job étudiant reste possible, mais au-delà de 240 heures par trimestre tu ne reçois pas d'allocations pour ce trimestre entier, sauf de juillet à septembre si tu continues tes études après l'été.",
+    "Tant que tu ne remplis pas les conditions pour les percevoir toi-même, ces allocations sont versées à la personne qui les reçoit pour toi, en général ton parent."
+   ],
+   "acquisition": "automatique"
+  },
+  {
+   "code": "FPIE_BXL",
+   "label": "Formation en entreprise (FPIE)",
+   "organisme": "Bruxelles Formation",
+   "description": "Une formation de 4 semaines à 6 mois dans une entreprise qui t'engage ensuite, pour une durée au moins égale et aux mêmes conditions. L'entreprise te verse une indemnité de formation.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es inscrit·e comme chercheur·se d'emploi",
+     "etat": "a_faire",
+     "questions": [],
+     "demarche": "Inscris-toi comme chercheur·se d'emploi, chez Actiris à Bruxelles ou au Forem en Wallonie."
+    },
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu n’as pas quitté ton emploi, et tu n’as jamais travaillé chez cet employeur",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "La FPIE ne va pas à qui a quitté son emploi, ni à qui a déjà travaillé chez le même employeur : Bruxelles Formation le vérifie avec toi."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.bruxellesformation.brussels/suivre-un-stage/fpi-en-entreprise/",
+   "source": {
+    "url": "https://www.bruxellesformation.brussels/suivre-un-stage/fpi-en-entreprise/",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "L'indemnité suit le salaire de la fonction, moins tes allocations de chômage ou ton revenu d'intégration éventuels. Pas chez un employeur pour qui tu as déjà travaillé, ni si tu as quitté ton emploi ; renseigne-toi chez Bruxelles Formation.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "STAGE_FIRST",
+   "label": "Stage First",
+   "organisme": "Actiris",
+   "description": "Un stage rémunéré de 3 à 6 mois à temps plein, dans une entreprise, une ASBL ou le secteur public partout en Belgique, pour une première expérience professionnelle.",
+   "state": "non_eligible",
+   "concerns_profile": true,
+   "reason": "Ce stage suit les études. Tant qu'elles ne sont pas terminées, il n'est pas ouvert.",
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es inscrit·e comme chercheur·se d'emploi",
+     "etat": "a_faire",
+     "questions": [],
+     "demarche": "Inscris-toi comme chercheur·se d'emploi, chez Actiris à Bruxelles ou au Forem en Wallonie."
+    },
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu as moins de 30 ans",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu n'as pas de diplôme au-delà du CESS",
+     "etat": "inconnue",
+     "questions": [
+      6
+     ]
+    },
+    {
+     "libelle": "Tu as terminé tes études",
+     "etat": "non_remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu es inscrit·e chez Actiris depuis au moins un mois",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend de la date de ton inscription : Actiris ou le Forem peut te la donner."
+    },
+    {
+     "libelle": "Tu n’as pas plus de 90 jours d’expérience professionnelle d’affilée",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Le Stage First est pour qui n'a pas plus de 90 jours d'expérience professionnelle d'affilée : Actiris le vérifie avec toi."
+    },
+    {
+     "libelle": "Tu n’as jamais fait de Stage First ni de stage de transition",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Le Stage First ne s'ouvre pas à qui a déjà fait un Stage First ou un stage de transition de plus de 3 mois : Actiris le vérifie avec toi."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.actiris.brussels/fr/citoyens/stage-first/",
+   "source": {
+    "url": "https://www.actiris.brussels/fr/citoyens/stage-first/",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Deux conditions portent sur ton parcours : tu ne dois pas avoir plus de 90 jours consécutifs d'expérience professionnelle, ni avoir déjà fait un stage de transition ou un Stage First de plus de trois mois.",
+    "Tu touches deux choses : une indemnité de ton employeur de 500 € bruts par mois, et une allocation journalière de maximum 26,82 €, à charge d'Actiris ou de l'ONEM.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "PRIME_INDEPENDANT",
+   "label": "Prime pour indépendant·e",
+   "organisme": "Actiris",
+   "description": "Une aide au démarrage quand tu lances ton activité d'indépendant·e après une période comme chercheur·se d'emploi.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es inscrit·e comme chercheur·se d'emploi",
+     "etat": "a_faire",
+     "questions": [],
+     "demarche": "Inscris-toi comme chercheur·se d'emploi, chez Actiris à Bruxelles ou au Forem en Wallonie."
+    },
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Ces 2 dernières années, tu n’as eu ni cette prime, ni Tremplin-indépendant, ni d’activité d’indépendant·e à titre principal",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "La prime ne va pas à qui, dans les 2 ans avant sa demande, l'a déjà reçue, a eu Tremplin-indépendant ou a été indépendant·e à titre principal, ni à qui a travaillé dans une coopérative d'activité : Actiris le vérifie avec toi."
+    }
+   ],
+   "amount": {
+    "value": 4000,
+    "unit": "EUR",
+    "period": null,
+    "source": {
+     "url": "https://www.actiris.brussels/fr/citoyens/devenir-independant/prime-pour-independant",
+     "verified_at": "2026-11-12"
+    }
+   },
+   "amount_is_maximum": true,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.actiris.brussels/fr/citoyens/devenir-independant/prime-pour-independant",
+   "source": {
+    "url": "https://www.actiris.brussels/fr/citoyens/devenir-independant/prime-pour-independant",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Ne fais aucune démarche pour devenir indépendant·e avant d'avoir obtenu l'avis d'opportunité d'une structure agréée, sans quoi la prime ne te sera pas accordée. Une fois indépendant·e à titre principal, introduis ta demande dans les trois mois qui suivent l'avis, sous peine d'irrecevabilité.",
+    "Le montant affiché est un maximum, versé en six tranches mensuelles dégressives : 1 250 € le premier mois, moins ensuite.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "SERVICE_SOCIAL_ULB",
+   "label": "Aide du service social de ton établissement",
+   "organisme": "Service social de l'ULB",
+   "description": "Le service social de l'ULB t'informe sur tes droits, t'accompagne dans tes démarches et traite les demandes d'aide financière pendant l'année académique. Son accueil te reçoit sans rendez-vous.",
+   "state": "eligible",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "etudes",
+   "demarche_url": "https://www.ulb.be/fr/aides-services-et-accompagnement/aides-financieres-sociales-et-inclusives",
+   "source": {
+    "url": "https://www.ulb.be/fr/aides-services-et-accompagnement/aides-financieres-sociales-et-inclusives",
+    "verified_at": "2026-10-14"
+   },
+   "mentions": [
+    "Ce calcul ne peut pas dire si tu obtiendras cette aide, seulement qu'elle existe et où la demander."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "MINERVAL_REDUIT",
+   "label": "Minerval réduit",
+   "organisme": "Direction des allocations d'études (FWB)",
+   "description": "Le minerval, ce sont tes frais d'inscription dans le supérieur. Il est réduit si les revenus de ton ménage sont sous un plafond, et nul si tu obtiens une allocation d'études.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es étudiant·e",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu étudies dans le supérieur en Fédération Wallonie-Bruxelles",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu es boursier·ère, ou les revenus de ton ménage sont intermédiaires",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend des revenus de toutes les personnes de ta composition de ménage : la Direction des allocations d'études les examine. Dépend des revenus de ton ménage : la Direction des allocations d'études fixe ta tranche de minerval. Dépend du diplôme que tu prépares : s'il n'est pas d'un niveau supérieur au tien, la Direction des allocations d'études n'applique pas de tarif réduit."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "etudes",
+   "demarche_url": "https://allocations-etudes.cfwb.be/conditions-et-montant/enseignement-superieur/minerval",
+   "source": {
+    "url": "https://allocations-etudes.cfwb.be/conditions-et-montant/enseignement-superieur/minerval",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Le minerval dépend de ta situation : 0 € si tu es boursier·ère, 374 € en condition modeste, 835 € en situation intermédiaire, 1 194 € au plein tarif. Ces montants valent pour 2026-2027 et sont indexés chaque année.",
+    "C'est la Direction des allocations d'études qui détermine ta tranche, sur les revenus de ton ménage. Ce calcul ne peut pas dire laquelle s'applique à toi : situe-toi dans la grille, et fais ta demande d'allocation d'études pour être fixé·e."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "ALLOCATION_ETUDES_SUPERIEUR",
+   "label": "Allocation d'études",
+   "organisme": "Direction des allocations d'études (FWB)",
+   "description": "La Fédération Wallonie-Bruxelles verse une allocation d'études aux étudiant·es du supérieur selon les revenus de leur ménage. L'obtenir fait de toi un·e boursier·ère, ce qui ouvre d'autres aides.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es étudiant·e",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu étudies dans le supérieur en Fédération Wallonie-Bruxelles",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Les revenus de ton ménage restent sous le plafond de l'allocation d'études",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend des revenus de toutes les personnes de ta composition de ménage : la Direction des allocations d'études les examine."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "etudes",
+   "demarche_url": "https://allocations-etudes.cfwb.be/conditions-et-montant/enseignement-superieur",
+   "source": {
+    "url": "https://allocations-etudes.cfwb.be/",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Si tu es seul·e sur ta composition de ménage, ou si aucun autre revenu ne peut compter, ce sont uniquement les tiens qui sont pris en compte. Il faut qu'ils figurent sur ton avertissement-extrait de rôle.",
+    "Selon ta situation personnelle, le montant d'une allocation d'études peut varier entre 90 et 6 000 euros. Ce n'est pas un montant que ce calcul peut estimer."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "CHEQUES_LANGUES_ACTIRIS",
+   "label": "Chèques langues",
+   "organisme": "Actiris",
+   "description": "Actiris te paie des cours de français, de néerlandais ou d'anglais pour préparer ta recherche d'emploi.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es inscrit·e comme chercheur·se d'emploi",
+     "etat": "a_faire",
+     "questions": [],
+     "demarche": "Inscris-toi comme chercheur·se d'emploi, chez Actiris à Bruxelles ou au Forem en Wallonie."
+    },
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu as 18 ans ou plus",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu as 65 ans au plus",
+     "etat": "remplie",
+     "questions": []
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.actiris.brussels/fr/citoyens/cheques-langues-projet-professionnel/",
+   "source": {
+    "url": "https://www.actiris.brussels/fr/citoyens/cheques-langues-projet-professionnel/",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Il faut savoir lire et écrire, passer d'abord un test de langue chez Actiris, sauf si tu débutes complètement, avoir un objectif professionnel bien défini et chercher activement un emploi. Selon ton niveau, tu suis 60 heures de cours en petit groupe ou 120 périodes en promotion sociale.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "CHEQUES_TIC_ACTIRIS",
+   "label": "Chèques TIC (cours d'informatique)",
+   "organisme": "Actiris",
+   "description": "Actiris te paie des cours d'informatique dans un centre agréé, de l'initiation à Word, Excel ou PowerPoint, choisis avec ton conseiller.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es inscrit·e comme chercheur·se d'emploi",
+     "etat": "a_faire",
+     "questions": [],
+     "demarche": "Inscris-toi comme chercheur·se d'emploi, chez Actiris à Bruxelles ou au Forem en Wallonie."
+    },
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.actiris.brussels/fr/citoyens/formation-en-informatique/",
+   "source": {
+    "url": "https://www.actiris.brussels/fr/citoyens/formation-en-informatique/",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Demande-les à ton conseiller Actiris, ou appelle le 0800 35 123 ; ils se combinent avec les chèques langues.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "CITE_DES_METIERS_BXL",
+   "label": "Cité des métiers de Bruxelles",
+   "organisme": "Cité des métiers de Bruxelles",
+   "description": "Des conseillers t'aident gratuitement, sans rendez-vous et de façon anonyme, à t'orienter, à trouver une formation ou un emploi.",
+   "state": "eligible",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.citedesmetiers.brussels/fr/accueil/je-me-rends-a-la-cite-des-metiers/",
+   "source": {
+    "url": "https://www.citedesmetiers.brussels/fr/accueil/faq-foire-aux-questions/",
+    "verified_at": "2026-09-28"
+   },
+   "mentions": [],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "MISSIONS_LOCALES_BXL",
+   "label": "Missions locales pour l'emploi",
+   "organisme": "Mission locale de Bruxelles-Ville",
+   "description": "Les neuf missions locales t'accompagnent, seul·e ou en groupe, dans ta recherche d'emploi ou de formation, quelle que soit ta commune.",
+   "state": "non_eligible",
+   "concerns_profile": true,
+   "reason": "Tu étudies sans être inscrit·e chez Actiris : les missions locales accompagnent les chercheur·ses d'emploi.",
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu cherches un emploi",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu n'es pas aux études, ou tu es inscrit·e chez Actiris",
+     "etat": "non_remplie",
+     "questions": []
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://missionlocalebxlville.be/a-votre-service/pour-votre-recherche-demploi/",
+   "source": {
+    "url": "https://be.brussels/fr/emploi/un-emploi-bruxelles/missions-locales-dinsertion-socio-professionnelle",
+    "verified_at": "2026-12-03"
+   },
+   "mentions": [],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "VALIDATION_COMPETENCES_WAL",
+   "label": "Validation des compétences",
+   "organisme": "Consortium de validation des compétences",
+   "description": "Si tu exerces un métier sans le diplôme qui va avec, tu peux faire reconnaître officiellement tes compétences par une épreuve et obtenir un titre de compétence.",
+   "state": "eligible",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "emploi",
+   "demarche_url": "https://www.validationdescompetences.be/contact",
+   "source": {
+    "url": "https://www.validationdescompetences.be/citoyens/",
+    "verified_at": "2026-12-03"
+   },
+   "mentions": [
+    "Il faut avoir de l'expérience dans le métier, et la validation n'existe pas encore pour tous les métiers."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "SNCB_REDUCTION_JEUNE",
+   "label": "Réduction jeune SNCB",
+   "organisme": "SNCB",
+   "description": "Tant que tu as moins de 26 ans, tes billets de train coûtent 40 % de moins, à toute heure et sans démarche.",
+   "state": "eligible",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu as moins de 26 ans",
+     "etat": "remplie",
+     "questions": []
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "mobilite",
+   "demarche_url": null,
+   "source": {
+    "url": "https://www.belgiantrain.be/fr/products/youth",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Avec la carte Train+, à 4 € par mois ou 32 € par an, tu paies au maximum 5,50 € par trajet en 2e classe, et 40 % de moins encore en heures creuses, le week-end et les jours fériés."
+   ],
+   "acquisition": "automatique"
+  },
+  {
+   "code": "SNCB_REDUCTION_BIM",
+   "label": "Réduction SNCB intervention majorée",
+   "organisme": "SNCB",
+   "description": "Avec l'intervention majorée, tes billets de train coûtent 40 % de moins, en 2e comme en 1re classe.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu as demandé des allocations, les revenus de ton ménage restent sous le plafond, ou tu reçois le revenu d'intégration depuis au moins 3 mois",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend de la date de ta demande d'allocations : un syndicat ou la CAPAC peut te la donner. Dépend des revenus de ton ménage : ta mutuelle peut te le dire. Ta mutuelle regarde les revenus de ton ménage de l'an dernier, ou ceux d'aujourd'hui si tu es au chômage ou en incapacité depuis 3 mois : elle te dit si tu y as droit."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "mobilite",
+   "demarche_url": "https://www.belgiantrain.be/fr/products/special-conditions/preferential-reimbursement-ticket",
+   "source": {
+    "url": "https://www.belgiantrain.be/fr/products/special-conditions/preferential-reimbursement-ticket",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Il te faut une Carte Intervention Majorée en cours de validité pour acheter tes billets à ce tarif. Elle est nominative.",
+    "Avec la carte Train+, à 4 € par mois ou 32 € par an, tu paies au maximum 5,50 € par trajet en 2e classe, et 40 % de moins encore en heures creuses, le week-end et les jours fériés."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "ALLOCATION_CHAUFFAGE",
+   "label": "Allocation de chauffage",
+   "organisme": "CPAS d'Ixelles",
+   "description": "Le Fonds social chauffage paie une partie de ta facture de mazout, de pétrole lampant ou de propane en vrac.",
+   "state": "non_eligible",
+   "concerns_profile": true,
+   "reason": "L'allocation va au ménage qui paie le chauffage : chez tes parents ou en colocation, c'est le logement entier qui la demande, sur les revenus de tous.",
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu vis seul·e ou en couple",
+     "etat": "non_remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Les revenus de ton ménage restent sous le plafond du Fonds social chauffage",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend des revenus de ton ou ta partenaire : le CPAS de ta commune les vérifie."
+    },
+    {
+     "libelle": "Ton logement est chauffé au mazout, au pétrole lampant ou au propane en vrac",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend de ton chauffage : au mazout, au pétrole lampant ou au propane en vrac, c'est le CPAS de ta commune qui l'accorde."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "logement",
+   "demarche_url": null,
+   "source": {
+    "url": "https://www.mi-is.be/fr/fonds-social-mazout",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Demande-la au CPAS de ta commune dans les 60 jours qui suivent la livraison.",
+    "Tu y as droit aussi si tu as un règlement collectif de dettes ou une médiation de dettes, et que le CPAS constate que tu ne peux pas payer ta facture de chauffage.",
+    "Le gaz naturel de ville, le propane et le butane en bonbonne n'y donnent pas droit."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "PRET_GARANTIE_SWCS",
+   "label": "Prêt à 0 % pour la garantie locative",
+   "organisme": "Société wallonne du crédit social (SWCS)",
+   "description": "La SWCS te prête ta garantie locative à 0 % : deux mois de loyer au plus, à rembourser en 36 mois (24 pour un kot), pour un logement en Wallonie.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu as 18 ans ou plus",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Le logement que tu loues est en Wallonie",
+     "etat": "inconnue",
+     "questions": [
+      40
+     ]
+    },
+    {
+     "libelle": "Ton logement n'est pas en Communauté germanophone",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "La SWCS ne prête pas pour un logement en Communauté germanophone. C'est la commune du logement que tu loues qui compte, pas celle où tu habites : la SWCS le vérifie."
+    },
+    {
+     "libelle": "Tu as au moins 1 500 € nets de rentrées par mois ou tu es étudiant·e, en kot",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Pour un kot étudiant, la SWCS ne demande pas 1 500 € nets par mois ; pour un logement ou une colocation ordinaire, si. C'est la SWCS qui te dit dans quel cas tu es."
+    },
+    {
+     "libelle": "Tu loues ou vas louer ton logement",
+     "etat": "inconnue",
+     "questions": [
+      22
+     ]
+    },
+    {
+     "libelle": "Tu n'as pas encore signé ton bail",
+     "etat": "inconnue",
+     "questions": [
+      22
+     ]
+    },
+    {
+     "libelle": "Tu n’es ni plein propriétaire ni usufruitier d’un autre logement",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Le prêt ne va pas à qui est plein propriétaire ou usufruitier d'un autre logement : la SWCS le vérifie avec toi."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": true,
+   "theme": "logement",
+   "demarche_url": "https://www.swcs.be/solutions/louer",
+   "source": {
+    "url": "https://www.swcs.be/garantie-locative-conditions-specifiques",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Le bail dure au moins un an (10 mois pour un kot), et les revenus imposables du ménage ne dépassent pas 81 700 € (122 800 € pour un kot).",
+    "Introduis ta demande en ligne, sur la plateforme de la SWCS, ou à l'un de ses guichets.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "INTERVENTION_SOCIALE_EAU_BXL",
+   "label": "Intervention sociale pour l'eau",
+   "organisme": "VIVAQUA",
+   "description": "Chaque année, VIVAQUA verse d'office une aide pour l'eau aux ménages domiciliés à Bruxelles au 1er janvier dont quelqu'un a le statut BIM : 58,70 € pour une personne seule, 53,36 € de plus par personne du ménage (2026).",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu as demandé des allocations, les revenus de ton ménage restent sous le plafond, ou tu reçois le revenu d'intégration depuis au moins 3 mois",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Dépend de la date de ta demande d'allocations : un syndicat ou la CAPAC peut te la donner. Dépend des revenus de ton ménage : ta mutuelle peut te le dire. Ta mutuelle regarde les revenus de ton ménage de l'an dernier, ou ceux d'aujourd'hui si tu es au chômage ou en incapacité depuis 3 mois : elle te dit si tu y as droit."
+    },
+    {
+     "libelle": "Tu habites en Région bruxelloise",
+     "etat": "remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu avais le statut BIM au 1er janvier",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "L'intervention vaut pour les ménages qui ont le statut BIM au 1er janvier ; obtenu en cours d'année, elle commence l'année suivante. C'est ta mutuelle qui te dit depuis quand tu l'as."
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "logement",
+   "demarche_url": null,
+   "source": {
+    "url": "https://www.vivaqua.be/fr/intervention-sociale/",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "Tu n'as rien à demander : VIVAQUA écrit à la personne de référence du ménage et verse l'aide sur son compte belge (s'il n'a pas son numéro, il le lui demande). Sans courrier alors que ton ménage remplit les conditions au 1er janvier, appelle VIVAQUA au 0800 62 168. Devenu·e BIM en cours d'année, tu la reçois l'année suivante.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "automatique"
+  },
+  {
+   "code": "TARIF_SOCIAL_ENERGIE",
+   "label": "Tarif social de l'énergie",
+   "organisme": "SPF Économie (énergie sociale)",
+   "description": "Un tarif social pour l'électricité et le gaz, le même chez tous les fournisseurs, quand tu reçois le revenu d'intégration ou une aide équivalente du CPAS. Le plus souvent, il est appliqué automatiquement.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Toi ou quelqu'un de ton ménage, l'un de vous reçoit le revenu d'intégration, une aide du CPAS ou une allocation de personne handicapée",
+     "etat": "inconnue",
+     "questions": [
+      38
+     ]
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "logement",
+   "demarche_url": null,
+   "source": {
+    "url": "https://www.socialsecurity.be/citizen/fr/assistance-sociale-et-cpas/aide-aux-frais-d-energie",
+    "verified_at": "2026-11-24"
+   },
+   "mentions": [
+    "Le plus souvent, ton fournisseur l'applique d'office : le SPF Économie lui dit à qui. Il ne l'est pas si tes données chez ton fournisseur ne sont pas celles du Registre national, ou dans un logement social chauffé au gaz par une installation collective : c'est alors le gestionnaire de l'immeuble qui le demande. Pour vérifier ou débloquer, appelle le SPF Économie au 0800 120 33.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "automatique"
+  },
+  {
+   "code": "INTERNET_SOCIAL",
+   "label": "Offre internet sociale",
+   "organisme": "Ton opérateur télécom",
+   "description": "Internet à la maison pour 20 € par mois au plus (42 € avec la télé ou le téléphone), et l'installation à moitié prix, quand toi ou quelqu'un de ton ménage reçoit le revenu d'intégration ou une aide équivalente du CPAS.",
+   "state": "indetermine",
+   "concerns_profile": true,
+   "reason": null,
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Toi ou quelqu'un de ton ménage, l'un de vous reçoit le revenu d'intégration, une aide du CPAS ou une allocation de personne handicapée",
+     "etat": "inconnue",
+     "questions": [
+      38
+     ]
+    }
+   ],
+   "amount": {
+    "value": 20,
+    "unit": "EUR",
+    "period": "mois",
+    "source": {
+     "url": "https://economie.fgov.be/fr/themes/line/telecommunications/offre-internet-sociale/evolution-des-prix-des",
+     "verified_at": "2026-12-04"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "argent",
+   "demarche_url": null,
+   "source": {
+    "url": "https://economie.fgov.be/fr/themes/line/telecommunications/offre-internet-sociale-un",
+    "verified_at": "2026-12-04"
+   },
+   "mentions": [
+    "Demande-la directement à un opérateur télécom qui la propose : c'est lui qui vérifie ton droit.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "demarche"
+  },
+  {
+   "code": "EXEMPTION_PROMOTION_SOCIALE",
+   "label": "Promotion sociale sans droit d'inscription",
+   "organisme": "Ton établissement de promotion sociale",
+   "description": "En promotion sociale (les cours pour adultes de la Fédération Wallonie-Bruxelles), tu ne paies pas le droit d'inscription si tu es sans emploi et inscrit·e comme chercheur·se d'emploi, en stage d'insertion, ou si tu reçois le revenu d'intégration.",
+   "state": "non_eligible",
+   "concerns_profile": true,
+   "reason": "L'exemption va aux chercheur·ses d'emploi sans emploi et inscrit·es, aux jeunes en stage d'insertion et à qui reçoit le revenu d'intégration.",
+   "refusal_kind": null,
+   "conditions": [
+    {
+     "libelle": "Tu es sans emploi et inscrit·e comme chercheur·se d'emploi ou tu reçois le revenu d'intégration",
+     "etat": "non_remplie",
+     "questions": []
+    }
+   ],
+   "amount": null,
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "etudes",
+   "demarche_url": "https://www.promotion-sociale.be/content/uploads/2025/05/52388_0000.pdf",
+   "source": {
+    "url": "https://www.promotion-sociale.be/content/uploads/2025/05/52388_0000.pdf",
+    "verified_at": "2026-11-27"
+   },
+   "mentions": [
+    "À ton inscription, apporte une attestation récente : du Forem ou d'Actiris, d'un syndicat, de la CAPAC ou du CPAS. Une personne en situation de handicap est aussi exemptée, sur preuve.",
+    "Ce calcul n'est pas une décision d'octroi."
+   ],
+   "acquisition": "automatique"
+  },
+  {
+   "code": "VACANCES_JEUNES",
+   "label": "Vacances jeunes",
+   "organisme": "Un syndicat ou la CAPAC : CAPAC, CSC, FGTB ou SYNOVA",
+   "description": "Si tu as fini tes études en 2025, tu peux compléter tes jours de congé de 2026 par des vacances jeunes, payées par l'ONEM.",
+   "state": "non_eligible",
+   "concerns_profile": true,
+   "reason": "Les vacances jeunes viennent après tes études : elles se prennent l'année qui suit leur fin.",
+   "refusal_kind": "temporaire",
+   "conditions": [
+    {
+     "libelle": "Tu as fini tes études",
+     "etat": "non_remplie",
+     "questions": []
+    },
+    {
+     "libelle": "Tu as fini tes études avant 2026",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": null
+    },
+    {
+     "libelle": "Tu as fini tes études en 2025 ou plus tard",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": null
+    },
+    {
+     "libelle": "Tu avais moins de 25 ans au 31 décembre 2025",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": null
+    },
+    {
+     "libelle": "Tu travailles comme salarié·e",
+     "etat": "inconnue",
+     "questions": [],
+     "pourquoi": "Les vacances jeunes se prennent pendant un travail salarié, après tes jours de congé ordinaires : un syndicat ou la CAPAC le vérifie."
+    },
+    {
+     "libelle": "Après tes études, en 2025, tu as travaillé au moins un mois comme salarié·e, hors service public et enseignement, avec au moins 13 jours de travail",
+     "etat": "inconnue",
+     "questions": [
+      45
+     ]
+    }
+   ],
+   "amount": {
+    "value": 15,
+    "unit": "EUR",
+    "period": "jour",
+    "source": {
+     "url": "https://www.onem.be/citoyens/conges/avez-vous-droit-aux-vacances-jeunes-",
+     "verified_at": "2026-12-03"
+    }
+   },
+   "amount_is_maximum": false,
+   "is_loan": false,
+   "theme": "travail",
+   "demarche_url": "https://www.onem.be/citoyens/conges/avez-vous-droit-aux-vacances-jeunes-",
+   "source": {
+    "url": "https://www.onem.be/citoyens/conges/avez-vous-droit-aux-vacances-jeunes-",
+    "verified_at": "2026-12-03"
+   },
+   "mentions": [
+    "Pour chaque jour de vacances jeunes, l'ONEM te verse 65 % de ton salaire brut du premier mois où tu les prends, plafonné à 3 071,92 € par mois : au plus 76,80 € bruts par jour.",
+    "Prends d'abord tes jours de congé ordinaires. À la fin du premier mois où tu prends des vacances jeunes, fais ta demande chez un syndicat ou à la CAPAC, avec le formulaire C103 vacances jeunes. Pour des vacances jeunes prises en 2026, elle doit arriver à l'ONEM au plus tard fin février 2027.",
+    "Les vacances jeunes ne s'ouvrent qu'une fois : si tu avais déjà fini des études puis travaillé, avant de les reprendre, elles ne s'ouvrent plus."
+   ],
+   "acquisition": "demarche"
+  }
+ ]
+}
