@@ -14,7 +14,7 @@
 **Transitions (moins de 400 ms en tout).**
 - 0 à 150 ms : la ligne choisie s'enfonce puis revient (le seul rebond), son bord et sa coche passent au violet.
 - 150 à 400 ms : l'écran sort en fondu vers le haut (16 px), le suivant monte du bas (24 px) ; la barre du bas se remplit pendant ce temps. Sens inversé au retour.
-- Mouvement réduit : fondu de 150 ms, rien ne se déplace, les tuiles d'organismes sont figées.
+- Mouvement réduit : fondu de 150 ms, rien ne se déplace, le rouleau d'organismes est figé sur trois tuiles.
 
 **Les deux moments forts (environ 900 ms, un appui les passe).**
 - Toi vers Tes besoins : le premier segment de la barre se ferme, sa coche se dessine, le nom « Tes besoins » s'allume, les six tuiles arrivent l'une après l'autre.
@@ -33,11 +33,11 @@
 
 ## 3. Les écrans
 
-1. **Départ.** Deux rangées de tuiles d'organismes défilent en sens opposés (un petit bouton pause, exigé par l'accessibilité). Titre « Trouve les aides faites pour toi ». Les quatre étapes sont la barre du bas elle-même, au repos. Bouton « C’est parti ».
+1. **Départ.** Un seul rouleau vertical de tuiles d'organismes, façon machine à sous, à gauche du titre : une fenêtre de trois tuiles, celle du milieu nette, les deux autres à demi coupées par le bord. Le rouleau avance d'une tuile à la fois et se pose (toutes les 1,6 s environ), avec un petit bouton pause exigé par l'accessibilité. À droite, le titre « Trouve les aides faites pour toi ». Texte à 200 % : le rouleau passe au-dessus du titre pour que rien ne se coupe. Les quatre étapes sont la barre du bas elle-même, au repos. Bouton « C’est parti ».
 2. **Toi.** Questions du moteur jusqu'à la situation incluse. À la première : une carte au-dessus de la barre, œil barré qui devient cadenas, avec la phrase exacte de la règle 7. Elle se range ensuite en un petit cadenas en haut à droite, qu'on peut rouvrir.
 3. **Tes besoins.** Titre « Choisis jusqu’à trois besoins », six tuiles (icône teintée, libellé du contrat), trois points qui se remplissent. Au troisième, les autres tuiles s'éteignent (texte toujours lisible) ; un appui dessus fait réagir les trois points et le dit au lecteur d'écran. « Continuer » dès un choix, « Tout voir » toujours là.
 4. **Ta vie.** Questions suivantes jusqu'à null. Titre : le libelle, tel quel.
-5. **Tes droits.** Titre « Tu as probablement droit à N aides » (N : lignes « À demander » et « Automatique » des besoins choisis), puis les lignes rangées par besoin choisi : nom, organisme, étiquette. Statut calculé strictement selon la table du contrat. Dans un groupe : À demander, Automatique, À vérifier, Pas pour toi ; un prêt jamais en premier. Aucun montant affiché.
+5. **Tes droits.** Titre « Tu as probablement droit à N aides » (« 1 aide » au singulier ; à zéro, la phrase provisoire fournie par le faux moteur, voir section 5) (N : lignes « À demander » et « Automatique » des besoins choisis), puis les lignes rangées par besoin choisi : nom, organisme, étiquette. Statut calculé strictement selon la table du contrat. Dans un groupe : À demander, Automatique, À vérifier, Pas pour toi ; un prêt jamais en premier. Aucun montant affiché.
 
 **La barre du bas.** Quatre segments nommés. Comme le total est inconnu, chaque réponse remplit un tiers de ce qui reste du segment en cours ; le segment ne se ferme qu'au vrai passage d'étape. Revenir en arrière la fait reculer. Elle annonce l'étape en cours aux lecteurs d'écran.
 
@@ -51,7 +51,7 @@ Ossature
 - `BarreEtapes`, `EnTete` (retour, cadenas), `FriseDeVie`, `TransitionEcran`, `PassageEtape`
 
 Départ
-- `DefileOrganismes`, `TuileOrganisme`
+- `RouleauOrganismes`, `TuileOrganisme`
 
 Questions : un composant par Format
 - `QuestionDate`, `QuestionCommune`, `QuestionChoixUnique`, `QuestionMoisAnnee`, `QuestionNumerique`, `QuestionOuiAvecDateOuNon`, `QuestionOuiAvecDateNonOuInconnu`
@@ -67,19 +67,20 @@ Briques
 
 - App web, tout dans le navigateur, une seule page. Réponses en mémoire seulement : recharger la page efface tout, c'est voulu. Rien dans l'adresse, rien de stocké, aucun cookie, aucune mesure d'audience, pas de Lovable Cloud.
 - `src/moteur/contrat.ts` : copie exacte de 3-contrat-moteur.ts. `src/moteur/faux-moteur.ts` : rejoue le JSON, avec la date future refusée, le revenu au-dessus de 5 000 en réponse rare, et la liste des huit communes. `src/moteur/index.ts` : le seul endroit où l'on branche un moteur.
+- Zéro aide : la phrase « [TEST] Aucune aide trouvée » est écrite dans `faux-moteur.ts` et nulle part ailleurs. L'interface `MoteurAides` n'a pas de place pour elle et je ne la modifie pas : le faux moteur l'expose à côté, et `src/moteur/index.ts` la transmet à l'écran d'arrivée, qui l'affiche sans la connaître. Avec le profil d'exemple, le cas se voit en choisissant seulement « Avoir plus d’argent ».
 - `src/styles/jetons.css` : toutes les couleurs, tailles, rayons, durées et courbes. Rien en dur dans les composants.
 - `src/parcours/statut.ts` (table du contrat), `etapes.ts` (la frontière « situation », seul code de question connu de l'app), `icones-reponses.ts` (icône par réponse, purement décoratif ; sans entrée, pas d'icône).
 - Dépendances : Poppins hébergée, Lucide. Animations en CSS et Web Animations API.
 - Dans le champ, l'app ne juge que ce qui est impossible à convertir (date incomplète ou inexistante). Tout le reste est jugé par le moteur.
 
-## 6. Points à confirmer (je pars sur le choix indiqué si tu ne dis rien)
+## 6. Choix validés
 
-1. **Noms sur les tuiles de départ.** Le contrat n'offre pas de liste d'organismes. Choix : un petit fichier modifiable avec des noms qui figurent tels quels dans le résultat du moteur (STIB, SNCB, Actiris, Bruxelles Formation, VIVAQUA, CAPAC). Donne-moi ta liste si tu en as une.
-2. **Le format `oui_avec_date_non_ou_inconnu` n'apparaît pas dans le jeu d'exemple.** Choix : un banc d'essai hors parcours (adresse `/banc`), nourri de questions marquées [TEST] rangées à côté du faux moteur, qui montre chaque Format et chaque Saisie.
-3. **Pas de symbole monétaire dans le champ nombre.** Le contrat ne distingue pas un montant d'un compte de personnes ; l'écrire à la main serait une règle dans l'interface.
-4. **Titre d'arrivée quand N vaut 0 ou 1.** Choix : « 1 aide » au singulier ; pour 0, il me faut ta phrase.
+1. **Noms du rouleau de départ** : un petit fichier modifiable, avec des noms qui figurent tels quels dans le résultat du moteur (STIB, SNCB, Actiris, Bruxelles Formation, VIVAQUA, CAPAC).
+2. **Banc d'essai hors parcours** (adresse `/banc`), nourri de questions marquées [TEST] rangées à côté du faux moteur : il montre chaque Format et chaque Saisie, dont `oui_avec_date_non_ou_inconnu`, absent du jeu d'exemple.
+3. **Pas de symbole monétaire dans le champ nombre** : le contrat ne distingue pas un montant d'un compte de personnes.
+4. **Titre d'arrivée** : « 1 aide » au singulier ; zéro aide, « [TEST] Aucune aide trouvée » venue du faux moteur, en attendant ta phrase.
 5. **Une `note` du moteur** s'affiche en bandeau discret sur l'écran suivant, puis disparaît.
-6. **Icônes devant les réponses** : je couvre les questions du jeu d'exemple ; les autres questions du vrai moteur s'afficheront sans icône tant que la table n'est pas complétée.
+6. **Icônes devant les réponses** : les questions du jeu d'exemple sont couvertes ; les autres s'affichent sans icône tant que la table n'est pas complétée.
 
 ## 7. Ordre de construction
 
