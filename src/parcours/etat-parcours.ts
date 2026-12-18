@@ -27,7 +27,8 @@ export type Action =
   | { type: "DEMARRER" }
   | { type: "REPONDU"; reponses: Reponses; note: string | null }
   | { type: "BESOINS_VALIDES"; cles: string[] }
-  | { type: "RETOUR" };
+  | { type: "RETOUR" }
+  | { type: "RECOMMENCER" };
 
 export const ETAT_INITIAL: Etat = {
   ecran: "depart",
@@ -87,6 +88,8 @@ export function creerReducteur(moteur: MoteurAides) {
           cle: etat.cle + 1,
         };
       }
+      case "RECOMMENCER":
+        return { ...ETAT_INITIAL, sens: -1, cle: etat.cle + 1 };
       case "RETOUR": {
         const entree = etat.pile[etat.pile.length - 1];
         if (!entree) return etat;
